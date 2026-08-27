@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "status": "UNVERIFIED_RESEARCH_INDEX",
+  "source_revision": "dbcb691dcb4fddd34d75bfd4eedc8264168eaeae",
+  "working_tree_dirty": true,
+  "artifacts": [
+    {
+      "dataset_id": "walker_6x8",
+      "input_rows": 48,
+      "high_rows": 48,
+      "recovered_rows": 0,
+      "unresolved_rows": 0,
+      "explicit_rejection_rows": 0,
+      "artifact_sha256": "4ec0d3efa1b384efb2634f7750bab8c8bff2af097658a0e25bfa2cea43c8b597",
+      "input_sha256": "bcf422a027b7b3f05d61efa124393042c4b28be29fb8f01bb07fd1f1fe4420f3"
+    },
+    {
+      "dataset_id": "oneweb_20260311",
+      "input_rows": 647,
+      "high_rows": 639,
+      "recovered_rows": 1,
+      "unresolved_rows": 7,
+      "explicit_rejection_rows": 0,
+      "artifact_sha256": "63fa6d78f240da337479a630fc54639c6dbc369125726994b385b530dd68521a",
+      "input_sha256": "794b188eba3cda93ab8493dadd0554db9435fd55eb40ff9985f66e6ea6f43d91"
+    },
+    {
+      "dataset_id": "oneweb_20260714",
+      "input_rows": 652,
+      "high_rows": 642,
+      "recovered_rows": 1,
+      "unresolved_rows": 9,
+      "explicit_rejection_rows": 0,
+      "artifact_sha256": "d5878a09d3693b3ccd0479aa539a405bd09ad7de74f6afe0c37447b18105ccd8",
+      "input_sha256": "2ac98eda64e531adea5ae528a4a8bb14aa52a9eb4fb8f759a23018e5abcdba8d"
+    },
+    {
+      "dataset_id": "starlink_20260715",
+      "input_rows": 10786,
+      "high_rows": 9306,
+      "recovered_rows": 824,
+      "unresolved_rows": 656,
+      "explicit_rejection_rows": 0,
+      "artifact_sha256": "0ba77a4319ccabc127e0470dae0dbe06ee8e4defd6ea87dd6239b4128547d458",
+      "input_sha256": "cbe0f07fc29b8789559eb2617d3a361b563172f155088fa7a3637300a23de4b4"
+    }
+  ],
+  "research_summaries": [
+    {
+      "name": "pose_rejection_summary_starlink_v2.json",
+      "sha256": "ed951ea693f9b483fe2f4d9f1dcaa493f928a30fee5b25fd40d5e5ef5a460255"
+    },
+    {
+      "name": "pose_evidence_aggregate_four_sources_current.json",
+      "sha256": "128a510511608b240d28089f84c79ff9599533aaf5b419077c778520a6328abd"
+    },
+    {
+      "name": "walker_resolution_stability_phase.json",
+      "sha256": "4a236d32e38b9e485ecd92ea2ce85f6248213e9364d1e92482071bddc47f34d7"
+    }
+  ]
+}

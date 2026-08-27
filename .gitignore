@@ -1,0 +1,16 @@
+# Generated research outputs and local inputs
+artifacts/
+data/raw/
+*.tle
+*.jsonl
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local machine metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+{
+  "source_revision": "dbcb691dcb4fddd34d75bfd4eedc8264168eaeae",
+  "working_tree_dirty": true,
+  "runtime": {
+    "python": "3.14.0",
+    "numpy": "2.4.1",
+    "scikit_learn": "1.8.0",
+    "sgp4": "2.25"
+  },
+  "source_hashes": {
+    "services/data/orbit_analysis/orbit_service_next/models.py": "44f5ae9f3208fc673421b99a0b7083ec80b6e456818109cd05ab215874e83657",
+    "services/data/orbit_analysis/orbit_service_next/orbital_features.py": "b4a24eb774f3e0ed200efebe307e7c911d0007b29f198ee752d6544eb91a7822",
+    "services/data/orbit_analysis/orbit_service_next/phase_ranking.py": "9f54f3e9754eb9e11c447c0f4854f2a1f989a120e70d0e83f7bf8fad282e0f54",
+    "services/data/orbit_analysis/orbit_service_next/pipeline.py": "17ce39074b2fcd8cb7dc2ec22a3f9a61ddf5e8eef46877e8b838518622ba6abc",
+    "services/data/orbit_analysis/orbit_service_next/plane_geometry.py": "599348480602a49fc8f63659e6b097d5eedf4b98257036137b6b3ba40e13f101",
+    "services/data/orbit_analysis/orbit_service_next/plane_result.py": "8ae04a8fa3994fb55a1fee9da8bcaab0a205ee382cdf2d7eab86a45b27cb5a87",
+    "services/data/orbit_analysis/orbit_service_next/propagation.py": "a621a46ce9b50e53874c2d5ade8332d294355077078dbdbfb013ac6711b3aa4e",
+    "services/data/orbit_analysis/orbit_service_next/research/direct_physical_candidate_indexed.py": "cf49629337656ea3032381c92e18053f9205bdca59ca113553226dba9f6bf412",
+    "services/data/orbit_analysis/orbit_service_next/research/pose_snapshot_artifact.py": "cc690757a0a5b561f8d7d5cacaf32473d25f6685bbb3db8c49559a2f7a3be813",
+    "services/data/orbit_analysis/orbit_service_next/shell_clustering.py": "d0afaf11331e086f0b8b581d68f805221d376267da2403c959ee663c14f404f3",
+    "services/data/orbit_analysis/orbit_service_next/tle_input.py": "e0b893770d61335224f0c138474e7934187ae5326ef028dda65993f3e8efeb7d"
+  }
+}
